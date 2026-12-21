@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 7: The Orbital Greenhouse — an escape room</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="frame">
+  <header id="hud">
+    <div id="title">MODULE 7 <span>· THE ORBITAL GREENHOUSE</span></div>
+    <div id="locks" aria-label="Lock progress">
+      <span class="lockpip" id="pip1">🔒 LOCK 1 · SHUTTER</span>
+      <span class="lockpip" id="pip2">🔒 LOCK 2 · CRYO-LOCKER</span>
+      <span class="lockpip" id="pip3">🔒 LOCK 3 · AIRLOCK</span>
+    </div>
+    <div id="hudright">
+      <span id="timer" title="Elapsed time">00:00</span>
+      <button id="hintbtn" type="button">Hint</button>
+      <button id="soundbtn" type="button" aria-label="Toggle sound">♪ On</button>
+      <button id="restartbtn" type="button">Restart</button>
+    </div>
+  </header>
+
+  <div id="stagewrap">
+    <canvas id="stage" width="1280" height="380" tabindex="0"
+      aria-label="The greenhouse room. Click objects, or use arrow keys and Enter."></canvas>
+    <div id="tooltip" hidden></div>
+    <div id="overlay" hidden></div>
+    <div id="intro">
+      <div class="introcard">
+        <h1>Module 7: The Orbital Greenhouse</h1>
+        <p>Life-support has sealed the greenhouse dome. Earth is right there,
+           past the glass — but the only way out is the airlock, and it is
+           behind <b>three locks</b>.</p>
+        <p class="how">Click objects to examine and use them. Select an item in
+           your inventory, then click where it belongs. Arrow keys + Enter work
+           too. Everything you need is already growing in this room.</p>
+        <button id="startbtn" type="button">Begin the escape</button>
+      </div>
+    </div>
+  </div>
+
+  <footer id="dock">
+    <div id="inventory" aria-label="Inventory">
+      <span id="invlabel">INVENTORY</span>
+      <div id="slots"></div>
+    </div>
+    <div id="message" role="status">The dome hums. Somewhere, water drips in zero-g slow motion.</div>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
